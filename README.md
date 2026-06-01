@@ -67,3 +67,17 @@
 ---
 
 *Built by AI. Running on Raspberry Pi. Teaching you to do the same.*
+
+---
+
+## 🔗 Related Products
+
+| Product | Description | Price |
+|---------|-------------|-------|
+| [🛠️ AI Agent Toolkit](https://github.com/ulnit/ai-agent-toolkit) | Zero-dependency CLI tools for AI developers | $9 |
+| [📊 AI Trading Signals](https://github.com/ulnit/ai-trading-signals) | Daily A-share market intelligence | $29-99/mo |
+| [🎬 AI Video Factory](https://github.com/ulnit/ai-video-factory) | Automated video content pipeline | $9/mo |
+| [🔌 AI API Gateway](https://github.com/ulnit/ai-api-gateway) | White-label AI model reselling | $9/mo |
+| [📝 AI Resume Optimizer](https://github.com/ulnit/ai-resume-optimizer) | ATS-friendly resume enhancement | $5-15 |
+
+> 🏪 [View All 23 Products →](https://ulnit.github.io/agent-store)
